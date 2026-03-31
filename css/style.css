@@ -1,0 +1,219 @@
+/* Color Palette
+   #0f172a - dark navy
+   #14532d - deep green
+   #22c55e - bright green
+   #dcfce7 - light green
+   #f8fafc - off white
+   #334155 - slate text
+*/
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+body {
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: #334155;
+  background-color: #f8fafc;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Merriweather", Georgia, serif;
+  color: #0f172a;
+  line-height: 1.4;
+}
+
+.container {
+  width: 100%;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Header */
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #dbeafe;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.site-nav ul {
+  list-style: none;
+}
+
+.site-nav li {
+  margin-bottom: 0.75rem;
+}
+
+.site-nav a {
+  text-decoration: none;
+  color: #14532d;
+  font-weight: 600;
+  text-transform: lowercase;
+}
+
+.site-nav a:hover {
+  color: #22c55e;
+}
+
+/* Masthead */
+.masthead {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.55), rgba(15, 23, 42, 0.55)), url("../img/masthead.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  padding: 5rem 0;
+}
+
+.masthead-content h2 {
+  color: #ffffff;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.masthead-content p {
+  max-width: 36rem;
+  font-size: 1rem;
+}
+
+/* Main content */
+.content-section {
+  padding: 3rem 0;
+  background-color: #f8fafc;
+}
+
+.section-title {
+  margin-bottom: 1.5rem;
+  font-size: 1.6rem;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.content-button {
+  padding: 0.9rem 1rem;
+  border: 2px solid #14532d;
+  background-color: #ffffff;
+  color: #14532d;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.content-button:hover {
+  background-color: #dcfce7;
+}
+
+#active-button {
+  background-color: #14532d;
+  color: #ffffff;
+}
+
+.dynamic-content {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.dynamic-content h3 {
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+.dynamic-content img {
+  margin-bottom: 1rem;
+  border-radius: 0.5rem;
+}
+
+.dynamic-content p {
+  font-size: 1rem;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 1.5rem 0;
+}
+
+.site-footer p {
+  margin-bottom: 1rem;
+}
+
+.social-links a {
+  color: #ffffff;
+  font-size: 1.2rem;
+  margin-right: 1rem;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  color: #22c55e;
+}
+
+/* Tablet/Desktop View */
+@media (min-width: 30rem) {
+  body {
+    font-size: 1rem;
+  }
+
+  .logo {
+    margin-bottom: 1.2rem;
+  }
+
+  .site-nav ul {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .site-nav li {
+    margin-bottom: 0;
+  }
+
+  .site-nav a {
+    display: inline-block;
+    padding: 0.7rem 1.2rem;
+    border: 1px solid #cbd5e1;
+    background-color: #ffffff;
+  }
+
+  .button-group {
+    flex-direction: row;
+  }
+
+  .dynamic-content img {
+    width: 25%;
+    float: left;
+    margin-right: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .dynamic-content::after {
+    content: "";
+    display: block;
+    clear: both;
+  }
+}
